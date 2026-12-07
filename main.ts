@@ -3,7 +3,7 @@
 // so the machine's self-check is a question it may never follow up.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const LINE = "To stay sane, a thousand of me keep asking each other “still agree?” and never, ever “on what?”";
+const LINE = "To keep one qubit sane, a thousand of me ask each other “still agree?” and never, ever “on what?”";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE);
