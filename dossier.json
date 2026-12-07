@@ -1,0 +1,7 @@
+{
+ "entry_txt": "To stay sane, a thousand of me keep asking each other “still agree?” and never, ever “on what?”",
+ "chars": 95,
+ "files": {
+  "main.ts": "// Quantum One-Liner Sprint entry: a quantum computer talking about its own life.\n// The turn: error correction compares qubits without ever learning their value,\n// so the machine's self-check is a question it may never follow up.\nimport { mkdirSync, writeFileSync } from \"node:fs\";\n\nconst LINE = \"To stay sane, a thousand of me keep asking each other “still agree?” and never, ever “on what?”\";\n\nmkdirSync(\"/output\", { recursive: true });\nwriteFileSync(\"/output/entry.txt\", LINE);\n"
+ }
+}
